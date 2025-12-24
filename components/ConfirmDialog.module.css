@@ -1,0 +1,45 @@
+.paper {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(20px);
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2) !important;
+  min-width: 400px;
+}
+
+.title {
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+.message {
+  color: #666 !important;
+  font-size: 16px !important;
+}
+
+.actions {
+  padding: 16px 24px !important;
+  gap: 12px;
+}
+
+.cancelButton {
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  border-color: rgba(0, 0, 0, 0.2) !important;
+  color: #666 !important;
+}
+
+.confirmButton {
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+@media (max-width: 768px) {
+  .paper {
+    min-width: 90vw;
+    margin: 16px;
+  }
+}
